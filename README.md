@@ -34,8 +34,8 @@ data-driven business decisions.
 ### Forecasting KPIs
 - What is the projected sales for the next 15 days?
 - What are the peak and low sales periods?
-- 
-- 
+
+  
 ## 🔗 Dashboard
 - **View Dashboard:** <a href="https://github.com/rajshabaskar/E-Commerce-Sales-Dashboard-Power-BI-/blob/main/PowerBI%20Data-Analyst%20Ecomerce%20dashboard.pdf">Click Here to View Dashboard</a>
 
