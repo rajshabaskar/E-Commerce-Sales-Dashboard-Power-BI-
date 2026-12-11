@@ -39,8 +39,7 @@ data-driven business decisions.
 ## 🔗 Dashboard
 - **View Dashboard:** <a href="https://github.com/rajshabaskar/E-Commerce-Sales-Dashboard-Power-BI-/blob/main/PowerBI%20Data-Analyst%20Ecomerce%20dashboard.pdf">Click Here to View Dashboard</a>
 
-
-## Project Process
+## 🔄 Project Process
 
 1. **Data Collection** — Took the SuperStore Sales Dataset (CSV, 9,800+ records)
 2. **Data Cleaning** — Removed extra columns, fixed dates, cleaned #N/A values
@@ -50,5 +49,6 @@ data-driven business decisions.
 6. **Forecasting** — Added 15-day sales forecast
 7. **Interactivity** — Added slicers and filters
 8. **Testing** — Verified data and KPIs
+
 - What is the average delivery time?
-- Which payment mode is most preferred?
+- Which payment mode is most preferred
